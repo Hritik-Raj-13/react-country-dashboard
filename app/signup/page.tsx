@@ -40,9 +40,7 @@ export default function SignupPage() {
 
     setIsLoading(true)
 
-    // Mock authentication - simulate API call
     setTimeout(() => {
-      // Generate mock JWT token
       const mockToken = btoa(
         JSON.stringify({
           header: { alg: "HS256", typ: "JWT" },

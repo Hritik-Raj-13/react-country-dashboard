@@ -1,0 +1,45 @@
+## Dependencies
+node_modules/
+
+## Next.js
+.next/
+out/
+next-env.d.ts
+
+## Environment variables
+.env
+.env.*
+!.env.example
+
+## Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+## OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+## IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+## TypeScript build info
+*.tsbuildinfo
+
+## Testing / Coverage
+coverage/
+
+## Misc
+.turbo/
+.vercel/
